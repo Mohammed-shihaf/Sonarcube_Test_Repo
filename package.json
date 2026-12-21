@@ -1,0 +1,11 @@
+{
+  "name": "order-service-js",
+  "version": "1.0.0",
+  "description": "Task 3 planted-evidence OrderService (JavaScript)",
+  "main": "src/orderService.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
