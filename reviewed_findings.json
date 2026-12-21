@@ -1,0 +1,40 @@
+{
+  "reviewed_total": 10,
+  "marked_not_an_issue": [
+    {
+      "file": "src/vulnerable.js",
+      "line": 31,
+      "rule": "no-var",
+      "reviewer": "QA Reviewer",
+      "reason": "Legacy stub kept."
+    },
+    {
+      "file": "src/vulnerable.js",
+      "line": 32,
+      "rule": "no-var",
+      "reviewer": "QA Reviewer",
+      "reason": "Legacy stub kept."
+    },
+    {
+      "file": "src/vulnerable.js",
+      "line": 33,
+      "rule": "no-var",
+      "reviewer": "QA Reviewer",
+      "reason": "Legacy stub kept."
+    },
+    {
+      "file": "src/vulnerable.js",
+      "line": 34,
+      "rule": "no-var",
+      "reviewer": "QA Reviewer",
+      "reason": "Legacy stub kept."
+    },
+    {
+      "file": "src/vulnerable.js",
+      "line": 35,
+      "rule": "eqeqeq",
+      "reviewer": "QA Reviewer",
+      "reason": "Intentional loose comparison."
+    }
+  ]
+}
