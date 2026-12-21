@@ -1,0 +1,12 @@
+{
+  "reviewed_total": 5,
+  "marked_not_an_issue": [
+    {
+      "file": "src/SecurityWarn.cs",
+      "line": 16,
+      "rule": "CS0219",
+      "reviewer": "QA Reviewer",
+      "reason": "Placeholder for audit tracing."
+    }
+  ]
+}
