@@ -1,0 +1,12 @@
+{
+  "reviewed_total": 5,
+  "marked_not_an_issue": [
+    {
+      "file": "src/securityWarn.ts",
+      "line": 9,
+      "rule": "@typescript-eslint/no-unused-vars",
+      "reviewer": "QA Reviewer",
+      "reason": "Placeholder for audit tracing."
+    }
+  ]
+}
