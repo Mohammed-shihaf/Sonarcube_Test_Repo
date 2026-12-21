@@ -6,6 +6,9 @@
   "scripts": {
     "test": "node --test"
   },
-  "dependencies": {},
-  "devDependencies": {}
+  "dependencies": {
+    "lodash": "4.17.19"
+  },
+  "devDependencies": {},
+  "license": "LGPL-2.1"
 }
