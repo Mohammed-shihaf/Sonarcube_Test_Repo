@@ -1,0 +1,40 @@
+{
+  "reviewed_total": 10,
+  "marked_not_an_issue": [
+    {
+      "file": "src/vulnerable.ts",
+      "line": 24,
+      "rule": "no-var",
+      "reviewer": "QA Reviewer",
+      "reason": "Legacy stub."
+    },
+    {
+      "file": "src/vulnerable.ts",
+      "line": 25,
+      "rule": "no-var",
+      "reviewer": "QA Reviewer",
+      "reason": "Legacy stub."
+    },
+    {
+      "file": "src/vulnerable.ts",
+      "line": 26,
+      "rule": "no-var",
+      "reviewer": "QA Reviewer",
+      "reason": "Legacy stub."
+    },
+    {
+      "file": "src/vulnerable.ts",
+      "line": 28,
+      "rule": "eqeqeq",
+      "reviewer": "QA Reviewer",
+      "reason": "Intentional."
+    },
+    {
+      "file": "src/vulnerable.ts",
+      "line": 31,
+      "rule": "no-empty",
+      "reviewer": "QA Reviewer",
+      "reason": "Suppressed intentionally."
+    }
+  ]
+}
