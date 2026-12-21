@@ -1,0 +1,40 @@
+{
+  "reviewed_total": 10,
+  "marked_not_an_issue": [
+    {
+      "file": "src/VulnerableService.cs",
+      "line": 28,
+      "rule": "CS0219",
+      "reviewer": "QA Reviewer",
+      "reason": "Legacy stub."
+    },
+    {
+      "file": "src/VulnerableService.cs",
+      "line": 29,
+      "rule": "CS0219",
+      "reviewer": "QA Reviewer",
+      "reason": "Legacy stub."
+    },
+    {
+      "file": "src/VulnerableService.cs",
+      "line": 30,
+      "rule": "CS0219",
+      "reviewer": "QA Reviewer",
+      "reason": "Legacy stub."
+    },
+    {
+      "file": "src/VulnerableService.cs",
+      "line": 38,
+      "rule": "CA1031",
+      "reviewer": "QA Reviewer",
+      "reason": "Broad catch intentional."
+    },
+    {
+      "file": "src/VulnerableService.cs",
+      "line": 23,
+      "rule": "CA5351",
+      "reviewer": "QA Reviewer",
+      "reason": "Non-security checksum."
+    }
+  ]
+}
