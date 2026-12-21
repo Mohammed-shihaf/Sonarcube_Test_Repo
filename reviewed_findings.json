@@ -1,0 +1,40 @@
+{
+  "reviewed_total": 10,
+  "marked_not_an_issue": [
+    {
+      "file": "src/vulnerable.py",
+      "line": 39,
+      "rule": "unused-variable",
+      "reviewer": "QA Reviewer",
+      "reason": "Legacy stub."
+    },
+    {
+      "file": "src/vulnerable.py",
+      "line": 40,
+      "rule": "unused-variable",
+      "reviewer": "QA Reviewer",
+      "reason": "Legacy stub."
+    },
+    {
+      "file": "src/vulnerable.py",
+      "line": 41,
+      "rule": "unused-variable",
+      "reviewer": "QA Reviewer",
+      "reason": "Legacy stub."
+    },
+    {
+      "file": "src/vulnerable.py",
+      "line": 45,
+      "rule": "bare-except",
+      "reviewer": "QA Reviewer",
+      "reason": "Broad handler intentional."
+    },
+    {
+      "file": "src/vulnerable.py",
+      "line": 34,
+      "rule": "insecure-hash-md5",
+      "reviewer": "QA Reviewer",
+      "reason": "Non-security checksum."
+    }
+  ]
+}
