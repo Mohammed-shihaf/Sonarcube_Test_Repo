@@ -1,0 +1,40 @@
+{
+  "reviewed_total": 10,
+  "marked_not_an_issue": [
+    {
+      "file": "src/main/java/com/task3/VulnerableService.java",
+      "line": 30,
+      "rule": "DLS_DEAD_LOCAL_STORE",
+      "reviewer": "QA Reviewer",
+      "reason": "Placeholder."
+    },
+    {
+      "file": "src/main/java/com/task3/VulnerableService.java",
+      "line": 31,
+      "rule": "DLS_DEAD_LOCAL_STORE",
+      "reviewer": "QA Reviewer",
+      "reason": "Placeholder."
+    },
+    {
+      "file": "src/main/java/com/task3/VulnerableService.java",
+      "line": 32,
+      "rule": "DLS_DEAD_LOCAL_STORE",
+      "reviewer": "QA Reviewer",
+      "reason": "Placeholder."
+    },
+    {
+      "file": "src/main/java/com/task3/VulnerableService.java",
+      "line": 37,
+      "rule": "DE_MIGHT_IGNORE",
+      "reviewer": "QA Reviewer",
+      "reason": "Ignored intentionally."
+    },
+    {
+      "file": "src/main/java/com/task3/VulnerableService.java",
+      "line": 25,
+      "rule": "WEAK_HASH",
+      "reviewer": "QA Reviewer",
+      "reason": "Non-security checksum."
+    }
+  ]
+}
