@@ -1,0 +1,12 @@
+{
+  "reviewed_total": 5,
+  "marked_not_an_issue": [
+    {
+      "file": "src/securityWarn.js",
+      "line": 12,
+      "rule": "no-unused-vars",
+      "reviewer": "QA Reviewer",
+      "reason": "Kept intentionally as a placeholder for audit log correlation."
+    }
+  ]
+}
