@@ -1,0 +1,12 @@
+{
+  "reviewed_total": 5,
+  "marked_not_an_issue": [
+    {
+      "file": "src/security_warn.py",
+      "line": 13,
+      "rule": "unused-variable",
+      "reviewer": "QA Reviewer",
+      "reason": "Placeholder for audit tracing."
+    }
+  ]
+}
