@@ -2,7 +2,7 @@ namespace OrderKit;
 
 public class PricingService
 {
-    public decimal CalculateSubtotal(IReadOnlyList<(decimal Price, int Quantity)> items)
+    public static decimal CalculateSubtotal(IReadOnlyList<(decimal Price, int Quantity)> items)
     {
         if (items.Count == 0)
         {
@@ -19,7 +19,7 @@ public class PricingService
         return Math.Round(total, 2);
     }
 
-    public decimal CalculateDiscount(decimal subtotal, string tier)
+    public static decimal CalculateDiscount(decimal subtotal, string tier)
     {
         if (subtotal <= 0m)
         {
@@ -36,7 +36,7 @@ public class PricingService
         return 0m;
     }
 
-    public decimal CalculateTax(decimal amount, decimal rate)
+    public static decimal CalculateTax(decimal amount, decimal rate)
     {
         if (amount <= 0m || rate <= 0m)
         {

@@ -2,7 +2,7 @@ namespace OrderKit;
 
 public class InventoryService
 {
-    public bool HasStock(Dictionary<string, int> stock, string sku, int quantity)
+    public static bool HasStock(Dictionary<string, int> stock, string sku, int quantity)
     {
         if (string.IsNullOrEmpty(sku) || quantity <= 0)
         {
@@ -11,7 +11,7 @@ public class InventoryService
         return stock.TryGetValue(sku, out int available) && available >= quantity;
     }
 
-    public bool Reserve(Dictionary<string, int> stock, string sku, int quantity)
+    public static bool Reserve(Dictionary<string, int> stock, string sku, int quantity)
     {
         if (!HasStock(stock, sku, quantity))
         {
@@ -21,7 +21,7 @@ public class InventoryService
         return true;
     }
 
-    public bool Restock(Dictionary<string, int> stock, string sku, int quantity)
+    public static bool Restock(Dictionary<string, int> stock, string sku, int quantity)
     {
         if (string.IsNullOrEmpty(sku) || quantity <= 0)
         {

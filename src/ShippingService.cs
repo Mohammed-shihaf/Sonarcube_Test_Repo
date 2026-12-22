@@ -2,7 +2,7 @@ namespace OrderKit;
 
 public class ShippingService
 {
-    public decimal CalculateFee(decimal weightKg, bool international)
+    public static decimal CalculateFee(decimal weightKg, bool international)
     {
         if (weightKg <= 0m)
         {
@@ -13,7 +13,7 @@ public class ShippingService
         return Math.Round(baseFee + weightKg * rate, 2);
     }
 
-    public bool IsFreeEligible(decimal subtotal, bool vip)
+    public static bool IsFreeEligible(decimal subtotal, bool vip)
     {
         return vip ? subtotal >= 50m : subtotal >= 100m;
     }
